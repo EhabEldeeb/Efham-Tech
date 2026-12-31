@@ -1,5 +1,16 @@
 var year = document.getElementById('year');
 if (year) year.textContent = new Date().getFullYear();
+// Split one ordered list into two columns: odd links right, even links left
+document.querySelectorAll('.half[data-split]').forEach(function (half) {
+  var even = half.querySelectorAll('li:nth-child(even)');
+  if (!even.length) return;
+  var other = document.createElement('section');
+  other.className = 'half';
+  var list = document.createElement('ul');
+  even.forEach(function (item) { list.appendChild(item); });
+  other.appendChild(list);
+  half.after(other);
+});
 document.querySelectorAll('.plate').forEach(function (plate) {
   plate.insertAdjacentHTML('beforeend',
     '<svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12H4M10 6l-6 6 6 6"/></svg>');
