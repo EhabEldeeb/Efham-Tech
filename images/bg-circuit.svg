@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 900">
+  <g fill="none" stroke="#3FA4E8" stroke-width="3" opacity=".32">
+    <path d="M60 0V140L100 180V260M0 220H40L80 260V420L130 470V520M140 0V90L180 130V200M0 400H30L60 430V600L110 650H170M0 640L40 680V900M90 900V780L140 730H200M220 900V800L190 770M260 0V60L300 100V330L260 370V450M400 520H340L300 560V680"/>
+    <circle cx="100" cy="268" r="8"/>
+    <circle cx="130" cy="528" r="8"/>
+    <circle cx="180" cy="208" r="8"/>
+    <circle cx="178" cy="650" r="8"/>
+    <circle cx="208" cy="730" r="8"/>
+    <circle cx="184" cy="764" r="8"/>
+    <circle cx="260" cy="458" r="8"/>
+    <circle cx="300" cy="688" r="8"/>
+  </g>
+</svg>
